@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Special for You 💖</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+<div id="heart-container"></div>
+<!--this is opening-->
+<div id="page1" class="page active">
+    <h2>Hiii pretty:3</h2>
+    <img src="greet.jpg" alt="Opening" class="img-cat">
+    <p>I have a small gift for you as a Valentine's gift, would you like to open it? o(*￣︶￣*)o</p>
+    <div class="btn-container">
+        <button onclick="showPage('alert1')">awh, yess!(●'◡'●)</button>
+        <button onclick="showPage('page4')" style="background: #ccc; color: #666; button:hover{ box-shadow: 0 5px 15px rgba(0, 0, 0, 0.285); }">ugh, not interested🙄</button>
+    </div>
+</div>
+
+<div id="alert1" class="page">
+    <h2>Are you sure you wanna see the lil gift?🧐🔍</h2>
+    <button onclick="showPage('alert2')">yes, i wanna see it👍</button>
+</div>
+
+<div id="alert2" class="page">
+    <h2>what if u don't like it cuz the gift is bad? :/</h2>
+    <button onclick="showPage('alert3')">lemme see then -_-</button>
+</div>
+
+<div id="alert3" class="page">
+    <h2>Don't judge okii? i'm tryin my best to make this just for youu🥺🥺</h2>
+    <button onclick="showPage('page2')">LEMME SEE IT😠</button>
+</div>
+
+<div id="page2" class="page">
+    <h2>Happy valentine day for youu^^</h2>
+    <br>
+    <img src="roses.png" alt="Foto 1" style="height: 200px; width: auto;">
+    <div id="letterText" class="letter-content" style="margin-top: 20px;">
+      hiii cutie ;3, I have nothing more to say than this, just a sentence full of hope and sincerity. 
+      Take good care of yourself, you are more valuable than you think, love yourself before loving others. 
+      Never think that you are alone because I will be here if you need me, listening to your stories, being your support, 
+      comforting you, and you can be yourself when you are with me. Don't be sad when people disappear from your life, 
+      life is about learning, understanding, and letting go. Keep fighting and make your dreams come true! 
+      I always love you, remember that po!(❁´◡`❁)
+    </div>
+    <a onclick="toggleReadMore()" id="readMoreBtn" class="read-more-btn">Read More</a>
+    <div class="music-info">
+        🎵 Sixpence None The Richer - Kiss Me
+        <audio id="bgMusic" loop>
+            <source src="kissme.mp3" type="audio/mpeg">
+        </audio>
+    </div>
+
+    <div class="btn-container">
+        <button onclick="showPage('page3')">what next?🤔</button>
+    </div>
+</div>
+
+    <div id="page3" class="page">
+        <h2>Just for Bibi 💖</h2>
+    <div class="polaroid-scroll">
+        <div class="polaroid">
+            <img src="bubundudu1.jpg" alt="-">
+            <span>i like making bibi mad😜🤫</span>
+        </div>
+        <div class="polaroid">
+            <img src="bibi1.jpeg" alt="-" style="width: 100%; object-fit: contain; background: none; display: block;">
+            <span>be confident😉</span>
+        </div>
+        <div class="polaroid">
+            <img src="bubundudu2.jpg" alt="-">
+            <span>us? ╰(*°▽°*)╯</span>
+        </div>
+        <div class="polaroid">
+            <img src="bibi2.jpeg" alt="-">
+            <span>such a sweet lil girl✨</span>
+        </div>
+        <div class="polaroid">
+            <img src="bubundudu3.jpg" alt="-">
+            <span>uwu</span>
+        </div>
+        <div class="polaroid">
+            <img src="bibi3.jpeg" alt="-">
+            <span>rawrrrr >;3</span>
+        </div>
+        <div class="polaroid">
+            <img src="ava.jpeg" alt="-">
+            <span>bibi' supporter!✌️😎</span>
+        </div>
+    </div>
+    <br>
+    <p style="font-size: 13px;">j-just shut u-up and ..listen! (mb i didn't use sound filter):b</p>
+    <div class="vn-container">
+    <a class="play-btn" id="vnToggle" onclick="toggleVN()">▶</a>
+    <div class="vn-info">
+        <p class="vn-title" style="margin: 4px 50px 10px;">cover song(short) by H</p>
+        <input type="range" id="vnSeekbar" class="vn-seekbar" value="0" min="0" step="1" oninput="seekVN()">
+    </div>
+    <audio id="coversong">
+    <source src="cover.mp4" type="audio/mpeg">
+    </audio>
+    </div>
+    <br>
+    <p style="font-size: 13px;">⬇️press to see the mini secret⬇️</p>
+    <div class="button-gallery">
+    <div class="btn-wrapper" onmousedown="showImg(this)" onmouseup="hideImg(this)" ontouchstart="showImg(this)" ontouchend="hideImg(this)">
+        <img src="meme1.jpg" class="pop-image">
+        <a class="circle-btn">🔍</a>
+    </div>
+
+    <div class="btn-wrapper" onmousedown="showImg(this)" onmouseup="hideImg(this)" ontouchstart="showImg(this)" ontouchend="hideImg(this)">
+        <img src="meme2.jpg" class="pop-image">
+        <a class="circle-btn">🔍</a>
+    </div>
+
+    <div class="btn-wrapper" onmousedown="showImg(this)" onmouseup="hideImg(this)" ontouchstart="showImg(this)" ontouchend="hideImg(this)">
+        <img src="meme3.jpg" class="pop-image">
+        <a class="circle-btn">🔍</a>
+    </div>
+
+    <div class="btn-wrapper" onmousedown="showImg(this)" onmouseup="hideImg(this)" ontouchstart="showImg(this)" ontouchend="hideImg(this)">
+        <img src="meme4.jpg" class="pop-image">
+        <a class="circle-btn">🔍</a>
+    </div>
+
+    <div class="btn-wrapper" onmousedown="showImg(this)" onmouseup="hideImg(this)" ontouchstart="showImg(this)" ontouchend="hideImg(this)">
+        <img src="meme5.jpg" class="pop-image">
+        <a class="circle-btn">🔍</a>
+    </div>
+    </div>
+
+    <p style="font-size: 13px;">hope you always have a good day!</p>
+    <div class="btn-container">
+        <button onclick="showPage('page1')">restart</button>
+    </div>
+    </div>
+
+    <div id="page4" class="page">
+        <h2>💔dawg💔</h2>
+        <img src="mad.jpg" alt="-" class="img-cat2">
+        <p>Why? You haven't seen it yet! Please think twice before refusing it, I'll be sad if you refuse the little gift I gave you! Please... reconsider your choice🥺😣</p>
+        <div class="btn-container">
+            <button onclick="showPage('page1')">fine..</button>
+            <button onclick="showModal()" style="background: #ccc; color: #666;">Whatever🙄</button>
+        </div>
+
+        <div id="customModal" class="modal-overlay">
+        <div class="modal-box">
+            <div class="modal-icon">😭💔</div>
+            <p id="modalMessage">FINE! Dont ever talk to me again!</p>
+            <button onclick="closeModal()" class="modal-btn">Okay, sorry... 🥺</button>
+        </div>
+</div>
+    </div>
+
+</div>
+
+<script>
+function showPage(pageId) {
+    const pages = document.querySelectorAll('.page');
+    pages.forEach(p => p.classList.remove('active'));
+
+    document.getElementById(pageId).classList.add('active');
+
+    let audio = document.getElementById('bgMusic');
+    if(pageId === 'page2') {
+        audio.play();
+    }
+}
+
+function showModal() {
+    document.getElementById('customModal').style.display = 'flex';
+}
+
+function closeModal() {
+    const modal = document.getElementById('customModal');
+    modal.style.transform = 'scale(0.9)';
+    modal.style.opacity = '0';
+    
+    setTimeout(() => {
+        modal.style.display = 'none';
+        modal.style.transform = 'scale(1)';
+        modal.style.opacity = '1';
+    }, 200);
+}
+
+function createHeart() {
+    const container = document.getElementById('heart-container');
+    const heart = document.createElement('div');
+    const hearts = ['❤️', '💖', '💗', '✨', '🌸'];
+    const randomHeart = hearts[Math.floor(Math.random() * hearts.length)];
+    const duration = Math.random() * 3 + 3;
+
+    heart.classList.add('heart-sparkle');
+    heart.innerHTML = randomHeart;
+    heart.style.left = Math.random() * 100 + 'vw';
+    heart.style.animationDuration = duration + 's';
+    heart.style.fontSize = Math.random() * 15 + 15 + 'px';
+
+    container.appendChild(heart);
+    setTimeout(() => {
+        heart.remove();
+    }, duration * 1000);
+}
+
+setInterval(createHeart, 300);
+
+const vnAudio = document.getElementById('coversong');
+const bgMusic = document.getElementById('bgMusic');
+const vnSeekbar = document.getElementById('vnSeekbar');
+const vnBtn = document.getElementById('vnToggle');
+const vnStatus = document.getElementById('vnStatus');
+
+function toggleVN() {
+    if (vnAudio.paused) {
+        if (!bgMusic.paused) {
+            bgMusic.pause();
+        }
+
+        vnAudio.play();
+        vnBtn.innerHTML = "⏸";
+        vnStatus.innerHTML = "🔊 the audio is playing... 🔊";
+    } else {
+        vnAudio.pause();
+        vnBtn.innerHTML = "▶";
+        vnStatus.innerHTML = "click to play/continue";
+    }
+}
+
+function seekVN() {
+    vnAudio.currentTime = vnSeekbar.value;
+}
+
+vnAudio.ontimeupdate = function() {
+    vnSeekbar.max = Math.floor(vnAudio.duration);
+    vnSeekbar.value = Math.floor(vnAudio.currentTime);
+};
+
+vnAudio.onended = function() {
+    vnBtn.innerHTML = "▶";
+    vnStatus.innerHTML = "Selesai. Click to restart";
+    vnSeekbar.value = 0;
+};
+
+function showImg(element) {
+    element.classList.add('active');
+}
+
+function hideImg(element) {
+    element.classList.remove('active');
+}
+
+function toggleReadMore() {
+const content = document.getElementById("letterText");
+const btnText = document.getElementById("readMoreBtn");
+
+if (content.classList.contains("expanded")) {
+    content.classList.remove("expanded");
+    btnText.innerHTML = "Read More";
+} else {
+    content.classList.add("expanded");
+    btnText.innerHTML = "Read Less";
+}
+}
+</script>
+</body>
+</html>
